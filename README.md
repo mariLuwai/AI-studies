@@ -1,2 +1,2 @@
 # AI-studies
-Repository with my study codes and theory in AI/ML world
+Just a bit of code and theory of all AI/ML I already study
